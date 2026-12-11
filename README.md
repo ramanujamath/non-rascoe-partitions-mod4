@@ -29,6 +29,8 @@ verification/
   appendix/decode_certificate.py             paper's Appendix A (certificate + SHA-256 check)
   appendix/verify_original_certificate.py    paper's Appendix B (cone-identity verifier)
   appendix/prove_square_scaling_29.py        paper's Appendix C (Sturm-bound verifier)
+  appendix/verify_certificate_vertical.py    supplementary: Lemma 4.1 by exact vertical decomposition
+  appendix/verify_convolution_ntt.py         supplementary: Thm 7.1 on the full range by exact NTT (numpy)
   nrlib.py                                   helpers for the independent checks
   check_partitions.py                        Thms 1.1, 1.2, Cor 5.1 directly on b(n), b1(n)
   check_reduction.py                         Section 2 (reduction to the cone count)

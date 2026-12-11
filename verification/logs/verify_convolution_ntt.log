@@ -1,0 +1,5 @@
+Exact convolution K5(N) for all N <= 1336320 by NTT modulo 998244353 and 469762049; consistent modulo 167772161.
+Direct summation agrees at 2023 sampled indices.
+Theorem 7.1 holds at all 23040 odd multiples of 29 up to 1336320.
+K5(N) - Q(N) is even at all 534528 odd N <= 1336320 coprime to 5.
+Total time 95.9 seconds.
